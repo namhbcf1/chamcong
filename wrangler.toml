@@ -1,0 +1,20 @@
+name = "chamcong"
+compatibility_date = "2024-01-01"
+pages_build_output_dir = "dist"
+
+# D1 Database Configuration
+[[d1_databases]]
+binding = "DB"
+database_name = "chamcong-db"
+database_id = "834f95ad-42fe-4845-8af4-be63db597ce0"
+
+# Pages Configuration
+[env.production]
+pages_build_output_dir = "dist"
+
+# D1 Database Configuration for Production
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "chamcong-db"
+database_id = "834f95ad-42fe-4845-8af4-be63db597ce0"
+
