@@ -961,7 +961,7 @@ export default function App() {
                            </div>
                          </div>
                          <div className="text-right flex items-center gap-3">
-                           <div>
+                     <div>
                              <div className="font-bold text-green-600 text-lg">{formatCurrency(studentData.totalAmount)}</div>
                            </div>
                            <ChevronRight 
@@ -977,39 +977,39 @@ export default function App() {
                              <div key={session.id} className="p-4 hover:bg-gray-100 flex justify-between items-start group">
                                <div className="flex-1">
                                  <div className="text-sm text-gray-500 flex items-center gap-1 mb-1">
-                                   <Calendar className="w-3 h-3" /> {session.date ? session.date.split('-').reverse().join('/') : 'N/A'} 
-                                 </div>
-                                 <div className="text-sm text-gray-500 flex items-center gap-1">
-                                    <Clock className="w-3 h-3" /> {session.startTime} - {session.endTime}
-                                 </div>
-                                 {session.note && <div className="text-xs text-orange-600 mt-1 italic">Note: {session.note}</div>}
-                               </div>
+                         <Calendar className="w-3 h-3" /> {session.date ? session.date.split('-').reverse().join('/') : 'N/A'} 
+                       </div>
+                       <div className="text-sm text-gray-500 flex items-center gap-1">
+                          <Clock className="w-3 h-3" /> {session.startTime} - {session.endTime}
+                       </div>
+                       {session.note && <div className="text-xs text-orange-600 mt-1 italic">Note: {session.note}</div>}
+                     </div>
                                <div className="text-right flex flex-col items-end gap-1 ml-4">
-                                 <div className="font-bold text-green-600">{formatCurrency(session.amount || 0)}</div>
-                                 <div className="flex gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
-                                   <button 
+                       <div className="font-bold text-green-600">{formatCurrency(session.amount || 0)}</div>
+                       <div className="flex gap-1 opacity-0 group-hover:opacity-100 transition-opacity">
+                         <button 
                                     onClick={(e) => {
                                       e.stopPropagation();
                                       handleEditSession(session);
                                     }}
-                                    className="text-xs text-blue-400 hover:text-blue-600 p-1 border border-blue-200 rounded"
-                                    title="Chỉnh sửa"
-                                   >
-                                     Sửa
-                                   </button>
-                                   <button 
+                          className="text-xs text-blue-400 hover:text-blue-600 p-1 border border-blue-200 rounded"
+                          title="Chỉnh sửa"
+                         >
+                           Sửa
+                         </button>
+                         <button 
                                     onClick={(e) => {
                                       e.stopPropagation();
                                       handleDeleteSession(session.id);
                                     }}
-                                    className="text-xs text-red-400 hover:text-red-600 p-1 border border-red-200 rounded"
-                                    title="Xóa"
-                                   >
-                                     Xóa
-                                   </button>
-                                 </div>
-                               </div>
-                             </div>
+                          className="text-xs text-red-400 hover:text-red-600 p-1 border border-red-200 rounded"
+                          title="Xóa"
+                         >
+                           Xóa
+                         </button>
+                       </div>
+                     </div>
+                   </div>
                            ))}
                          </div>
                        )}

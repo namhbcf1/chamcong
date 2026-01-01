@@ -138,13 +138,13 @@ export async function onRequest(context) {
         if (!result) {
           return new Response(JSON.stringify({ error: 'Student not found after update' }), {
             status: 500,
-            headers: { ...corsHeaders, 'Content-Type': 'application/json' },
-          });
-        }
-
-        return new Response(JSON.stringify(result), {
           headers: { ...corsHeaders, 'Content-Type': 'application/json' },
         });
+      }
+
+      return new Response(JSON.stringify(result), {
+        headers: { ...corsHeaders, 'Content-Type': 'application/json' },
+      });
       } catch (updateError) {
         console.error('Update query error:', updateError);
         console.error('Update error stack:', updateError.stack);
